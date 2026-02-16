@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Корзина - Цветочный магазин</title>
+</head>
+<body bgcolor="#fff5f8" text="#5a4a4a" link="#b37777" vlink="#b37777">
+    <center>
+        <table width="100%" cellpadding="10" bgcolor="#ffe4ec">
+            <tr>
+                <td align="center">
+                    <a href="index.html">Главная</a> | 
+                    <a href="about.html">О нас</a> | 
+                    <a href="reviews.html">Отзывы</a> | 
+                    <a href="cart.html">Корзина</a>
+                </td>
+            </tr>
+        </table>
+
+        <h1><font color="#b37777">Корзина</font></h1>
+
+        <table width="60%" cellpadding="20">
+            <tr align="center">
+                <td bgcolor="white" style="border:1px solid #ffd9e6; border-radius:25px">
+                    <h3><font color="#b37777">Розовое облако</font></h3>
+                    <p>85 BYN x 1</p>
+                    <button>Удалить</button>
+                </td>
+                <td bgcolor="white" style="border:1px solid #ffd9e6; border-radius:25px">
+                    <h3><font color="#b37777">Белоснежка</font></h3>
+                    <p>62 BYN x 2</p>
+                    <button>Удалить</button>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <br><br>
+        <table width="50%" bgcolor="white" cellpadding="20" style="border:1px solid #ffd9e6; border-radius:25px">
+            <tr>
+                <td align="center">
+                    <h3><font color="#b37777">Оформление заказа</font></h3>
+                    <form>
+                        <input type="text" name="name" placeholder="Ваше имя" required><br><br>
+                        <input type="tel" name="phone" placeholder="Телефон" required><br><br>
+                        <input type="email" name="email" placeholder="Email" required><br><br>
+                        <textarea name="address" placeholder="Адрес доставки" rows="3" cols="30" required></textarea><br><br>
+                        <textarea name="comment" placeholder="Комментарий к заказу" rows="2" cols="30"></textarea><br><br>
+                        <fieldset>
+                            <legend>Способ доставки</legend>
+                            <input type="radio" name="delivery" value="pickup" id="pickup" checked>
+                            <label for="pickup">Самовывоз</label><br>
+                            <input type="radio" name="delivery" value="courier" id="courier">
+                            <label for="courier">Доставка курьером</label>
+                        </fieldset>
+                        <br>
+                        <fieldset>
+                            <legend>Способ оплаты</legend>
+                            <input type="radio" name="payment" value="card" id="card" checked>
+                            <label for="card">Картой онлайн</label><br>
+                            <input type="radio" name="payment" value="cash" id="cash">
+                            <label for="cash">Наличными при получении</label>
+                        </fieldset>
+                        <br>
+                        <label>
+                            <input type="checkbox" name="subscribe" value="yes">
+                            Хочу получать новости о скидках
+                        </label>
+                        <br><br>
+                        <button type="submit">Подтвердить заказ</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+        
+	<footer>© Фурса Татьяна, 2026</footer>
+
+    </center>
+</body>
+</html>
